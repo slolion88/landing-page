@@ -58,7 +58,6 @@ body {
 
 ul {
     list-style-type: none;
-    font-weight: 300;
 
     padding: 0px;
     margin: 0px;
@@ -69,7 +68,8 @@ ul {
 }
 
 a {
-    color: #fff;
+    color: #E5E7EB;
+    font-size: 18px;
     text-decoration: none;
 }
 
